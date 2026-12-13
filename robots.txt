@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://walkinband-creator.github.io/nagano-snowboard/sitemap.xml
