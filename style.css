@@ -330,3 +330,12 @@ footer{margin-top:64px;font-size:11px;color:var(--grey);line-height:2}
   .mood-text{grid-column:2;padding:0}
   .mood-b{grid-column:3;align-self:end;margin:0 0 -40px}
 }
+
+/* 影片連結卡 */
+.reel{display:block;max-width:280px;margin:34px auto 0;color:inherit;text-decoration:none;text-align:center}
+.reel-pic{position:relative;display:block;overflow:hidden}
+.reel-pic img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;transition:transform 1.1s var(--ease)}
+.reel-pic i{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);width:58px;height:58px;border:1px solid rgba(255,255,255,.85);border-radius:50%;background:rgba(10,10,11,.45);color:#fff;font-style:normal;font-size:18px;display:flex;align-items:center;justify-content:center}
+.reel b{display:block;padding-top:12px;font-size:14px;letter-spacing:.1em}
+.reel small{display:block;font-size:12px;letter-spacing:.14em;color:var(--grey)}
+.reel:hover img{transform:scale(1.05)}
